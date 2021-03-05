@@ -6,3 +6,7 @@ https://linuxconfig.org/how-to-switch-between-multiple-gcc-and-g-compiler-versio
 >fatal error: jack/jack.h: No such file or directory
 
 `sudo apt-get install libjack-dev`
+
+>fatal error: X11/Xcursor/Xcursor.h: No such file or directory
+`libxcursor-dev`
+
